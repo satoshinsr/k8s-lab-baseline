@@ -1,0 +1,8 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+resources:
+  - 00-namespaces.yaml
+  - 10-resourcequotas.yaml
+  - 20-limitranges.yaml
+  - 30-networkpolicies.yaml
+  - 40-rbac.yaml

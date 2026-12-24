@@ -1,0 +1,5 @@
+# One node is enough for these labs. The node image is left to the installed kind release.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+  - role: control-plane
